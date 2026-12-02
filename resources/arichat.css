@@ -1,0 +1,195 @@
+/* This is for the main box */
+div.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+div.flex-container > div {
+    margin: 10px;
+}
+
+@media screen and (max-width:450px) {
+  div.flex-container {
+    flex-direction: column;
+  }
+}
+
+/* chat container contains the chat :) */
+.chat-container {
+    margin: auto;
+    border-style: double double double solid;
+    outline: 5px solid #b99061;
+    border-width: 5px;
+    border-color: #ebcf8d;
+    background-color: #b99061;
+    background-image: linear-gradient(to bottom, #b99061, #9a6f4c);
+    color: #ffefbb;
+    text-shadow: 0px 0px 2px #ebcf8d;
+    overflow: visible;
+    max-width: 350px;
+    min-height: 600px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: Perpetua, "Chakra Petch", "Courier New", monospace;
+ }
+
+/* side box is for the flex, containers are for each section */
+.side-box{
+    flex-basis: 150px;
+    position: sticky;
+    bottom: 0;
+}
+
+.side-container {
+    border-style: double solid double double;
+    outline: 5px solid #b99061;
+    border-width: 5px;
+    border-color: #ebcf8d;
+    background-color: #b99061;
+    background-image: linear-gradient(to bottom, #b99061, #9a6f4c);
+    color: #ffefbb;
+    text-shadow: 0px 0px 2px #ebcf8d;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    flex-basis: 100px;
+    font-family: Perpetua, "Chakra Petch", "Courier New", monospace;
+ }
+
+/* text formatting */
+.chat-container p:hover {
+    text-shadow: 0px 0px 3px #ffefbb;
+}
+
+.sender {
+    color: white;
+    text-shadow: 0px 0px 3px #ebcf8d;
+    padding-right: 10px;
+ }
+.sender:hover {
+    text-shadow: 0px 0px 5px #ffefbb;
+ }
+.sender::after {
+    font-size: 80%;
+    padding-left: 3px;
+    font-family: "Kode Mono", Courier New, monospace;
+    content: "𝄆";
+ }
+
+.chat-title {
+    color: white;
+    font-size: 20px;
+    text-shadow: 0px 0px 3px #ebcf8d;
+    text-align: center;
+    border-bottom-style: solid;
+    border-color: #ebcf8d;
+    padding-bottom: 15px;
+    font-family: "Trajan Pro", Copperplate, Times, serif
+ }
+ .chat-title:hover {
+    text-shadow: 0px 0px 5px #ffefbb;
+ }
+
+.false-link {
+    color: white;
+}
+
+.reply {
+    font-size: 90%;
+    opacity: 50%;
+    padding-left: 5px;
+    margin-left: 5px;
+    border-left: solid;
+}
+
+.work-code {
+    font-size: 70%;
+    opacity: 50%;
+    padding-left: 5px;
+    border-left: solid;
+    text-align: center;
+    font-family: "Kode Mono", Courier New, monospace;
+}
+
+/* dropdown styling */
+.dropdown {
+    position: relative;
+    color: white;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1px;
+}
+
+.dropdown-content {
+    display: none;
+    z-index: 2;
+    position: absolute;
+    left: 50px;
+    border-style: solid double double double;
+    outline: 5px solid #b99061;
+    border-width: 5px;
+    border-color: #ebcf8d;
+    background-color: #b99061;
+    background-image: linear-gradient(to bottom, #b99061, #9a6f4c);
+    color: #ffefbb;
+    text-shadow: 0px 0px 2px #ebcf8d;
+    padding: 20px;
+    padding-right: 15px;
+    margin: 10px;
+    margin-bottom: 20px;
+    width: 300px;
+    margin-top: 0px;
+    flex-basis: 50px;
+    box-shadow: 0px 0px 5px 5px #ffefbb;
+    font-family: Perpetua, "Chakra Petch", "Courier New", monospace;
+
+}
+.sign {
+    width: 15px;
+    height: 15px;
+    display:inline;
+    color: (#ebcf8d);
+    vertical-align: middle;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(230deg) brightness(107%) contrast(102%);
+    }
+
+.dropdown:hover  .dropdown-content{
+  display: block;
+}
+
+.custom-code {
+    border: double;
+    border-radius: 5px;
+    background-color: #555555;
+    color: #ffefbb;
+    text-shadow: 0px 0px 2px #ebcf8d;
+    border-color: #aaaaaa;
+    outline: 2px solid #555555;
+    padding: 5px;
+}
+
+.custom-block {
+    border: inset;
+    border-radius: 5px;
+    background-color: #333333;
+    color: #dddddd;
+    outline: 2px solid #333333;
+    padding: 5px;
+    font-size: 80%;
+    font-family: Kode Mono, Courier New, monospace;
+}
+
+.custom-highlight {
+    color: #ffffff;
+    text-shadow: 0px 0px 2px #88dfee;
+}
+
+.custom-small {
+    font-size: 60%;
+    opacity: 50%;
+}
+
+.chat-container > h1 {
+    font-size: 140%;
+    text-align: center;
+}
